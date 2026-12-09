@@ -40,3 +40,4 @@
   become: false
   roles:
     - laya
+    - opencode
